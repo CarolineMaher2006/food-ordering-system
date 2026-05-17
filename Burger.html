@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC-BurgerPage</title>
+    <link rel="stylesheet" href="Css/Menu.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="nav-bar-container">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+    </header>
+    <div class="tittle"><h2>Our Menu</h2></div>
+    <section class="categories">
+        <nav>
+            <a href="Menu.html">All</a>
+            <a href="Burger.html" style="background-color: white;">Burger</a>
+            <a href="Pizza.html">Pizza</a>
+            <a href="Drinks.html">Drinks</a>
+            <a href="Dessert.html">Desserts</a>
+            <a href="Snacks.html">Snacks</a>
+
+        </nav>
+    </section>
+
+<section class="cards">
+
+    <div class="cards-info">
+        <img src="Assets/Images/burger1.jpg" alt="burger1">
+        <h2>The Smoky Brisket</h2>
+        <h2>150 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+        <button onclick="addToCart({
+            id:'101',
+            name:'The Smoky Brisket',
+            price:150,
+            time : 15
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger2.jpg" alt="burger2">
+        <h2>The Aoha Burger</h2>
+        <h2>120 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+        <button onclick="addToCart({
+            id:'102',
+            name:'The Aoha Burger',
+            price:120,
+            
+            time : 20
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger3.jpg" alt="burger3">
+        <h2>The Aloha Burger</h2>
+        <h2>140 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+        <button onclick="addToCart({
+            id:'103',
+            name:'The Aloha Burger',
+            price:140,
+            time : 20
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger4.jpg" alt="burger4">
+        <h2>The Mediterranean</h2>
+        <h2>150 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 25 min</h4>
+
+        <button onclick="addToCart({
+            id:'104',
+            name:'The Mediterranean',
+            price:150,
+             time : 25
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger5.jpg" alt="burger5">
+        <h2>The Spicy Seoul</h2>
+        <h2>130 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+        <button onclick="addToCart({
+            id:'105',
+            name:'The Spicy Seoul',
+            price:130,
+             time : 20
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger6.jpg" alt="burger6">
+        <h2>The Truffle Double</h2>
+        <h2>180 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+        <button onclick="addToCart({
+            id:'106',
+            name:'The Truffle Double',
+            price:180,
+             time : 20
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger7.jpg" alt="burger7">
+        <h2>The Hot Chi's</h2>
+        <h2>160 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 25 min</h4>
+
+        <button onclick="addToCart({
+            id:'107',
+            name:'The Hot Chi\'s',
+            price:160,
+            time : 25
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+    <div class="cards-info">
+        <img src="Assets/Images/Burger9.jpg" alt="burger9">
+        <h2>The VEG Delight</h2>
+        <h2>130 EGP</h2>
+        <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+        <button onclick="addToCart({
+            id:'108',
+            name:'The VEG Delight',
+            price:130,
+            time : 15
+        })">
+
+            <i class="fa fa-shopping-cart"></i> Add to Cart
+
+        </button>
+    </div>
+
+</section>
+
+<script src="Js/cartManagment.js"></script>
+</body>
+</html>

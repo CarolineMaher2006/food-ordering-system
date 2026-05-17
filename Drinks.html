@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC - Drinks Page</title>
+
+    <link rel="stylesheet" href="Css/Menu.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="nav-bar-container">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <div class="tittle">
+        <h2>Our Menu</h2>
+    </div>
+
+    <section class="categories">
+
+        <nav>
+            <a href="Menu.html">All</a>
+            <a href="Burger.html">Burger</a>
+            <a href="Pizza.html">Pizza</a>
+            <a href="Drinks.html" style="background-color: white;">Drinks</a>
+            <a href="Dessert.html">Desserts</a>
+            <a href="Snacks.html">Snacks</a>
+        </nav>
+
+    </section>
+
+    <section class="cards">
+
+        <!-- Drink 1 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks1.jpg" alt="drinks1">
+
+            <h2>The Lavender Latte</h2>
+
+            <h2>110 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 15 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'301',
+                name:'The Lavender Latte',
+                price:110,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Drink 2 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks2.jpg" alt="drinks2">
+
+            <h2>The Mango Tango</h2>
+
+            <h2>100 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 12 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'302',
+                name:'The Mango Tango',
+                price:100,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Drink 3 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks3.jpg" alt="drinks3">
+
+            <h2>The Smoked Old Fashioned</h2>
+
+            <h2>140 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 12 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'303',
+                name:'The Smoked Old Fashioned',
+                price:140,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Drink 4 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks4.jpg" alt="drinks4">
+
+            <h2>The Berry Blast Smoothie</h2>
+
+            <h2>140 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 15 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'304',
+                name:'The Berry Blast Smoothie',
+                price:140,
+                
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Drink 5 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks5.jpg" alt="drinks5">
+
+            <h2>Mint Mojito</h2>
+
+            <h2>120 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 12 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'305',
+                name:'Mint Mojito',
+                price:120,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Drink 6 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/drinks6.jpg" alt="drinks6">
+
+            <h2>Royal Espresso</h2>
+
+            <h2>120 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 10 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'306',
+                name:'Royal Espresso',
+                price:120,
+            time : 10
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="Js/cartManagment.js"></script>
+
+</body>
+
+</html>

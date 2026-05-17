@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC-Menu Page</title>
+    <link rel="stylesheet" href="Css/Menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="Css/cart.css">
+
+</head>
+
+<body>
+    <header class="nav-bar-container">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+    </header>
+    <div class="tittle">
+        <h2> Your Cart</h2>
+    </div>
+    <section class="container">
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Cooking Time</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody class="cart-items">
+            <!-- Cart Items Will Be Added Here -->
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">
+                    <strong>Grand Total</strong>
+                </td>
+
+                <td colspan="3" class="total-price">
+                    0 EGP
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+<center>
+
+    <button onclick="clearCart()" class="clear-cart-btn">
+        Clear Cart
+    </button>
+     <button onclick="checkout()" class="checkout-btn">
+        Checkout
+    </button>
+</center>
+
+</section>
+     <script src="Js/cartManagment.js"></script>
+     <script>
+        function checkout() {
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    // redirect to contact page
+    window.location.href = "Contact.html";
+}
+     </script>
+    </body>
+</html>

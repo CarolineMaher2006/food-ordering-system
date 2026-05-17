@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC - Snacks Page</title>
+
+    <link rel="stylesheet" href="Css/Menu.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="nav-bar-container">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <div class="tittle">
+        <h2>Our Menu</h2>
+    </div>
+
+    <section class="categories">
+
+        <nav>
+            <a href="Menu.html">All</a>
+            <a href="Burger.html">Burger</a>
+            <a href="Pizza.html">Pizza</a>
+            <a href="Drinks.html">Drinks</a>
+            <a href="Dessert.html">Desserts</a>
+            <a href="Snacks.html" style="background-color: white;">Snacks</a>
+        </nav>
+
+    </section>
+
+    <section class="cards">
+
+        <!-- Snack 1 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/snack1.jpg" alt="snack1">
+
+            <h2>The Exotic Fruit Plate</h2>
+            <h2>140 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 12 min</h4>
+
+            <button onclick="addToCart({
+                id:'501',
+                name:'The Exotic Fruit Plate',
+                price:140,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Snack 2 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/snack2.jpg" alt="snack2">
+
+            <h2>The Truffle Fries</h2>
+            <h2>130 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 13 min</h4>
+
+            <button onclick="addToCart({
+                id:'502',
+                name:'The Truffle Fries',
+                price:130,
+                time : 13
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Snack 3 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/snack3.jpg" alt="snack3">
+
+            <h2>The Wagyu Skewers</h2>
+            <h2>160 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'503',
+                name:'The Wagyu Skewers',
+                price:160,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Snack 4 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/snack4.jpg" alt="snack4">
+
+            <h2>Garden Fresh</h2>
+            <h2>80 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 14 min</h4>
+
+            <button onclick="addToCart({
+                id:'504',
+                name:'Garden Fresh',
+                price:80,
+            time : 14
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Snack 5 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/snack5.jpg" alt="snack5">
+
+            <h2>The Duck Spring Rolls</h2>
+            <h2>160 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 12 min</h4>
+
+            <button onclick="addToCart({
+                id:'505',
+                name:'The Duck Spring Rolls',
+                price:160,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="Js/cartManagment.js"></script>
+
+</body>
+
+</html>

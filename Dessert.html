@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC - Dessert Page</title>
+
+    <link rel="stylesheet" href="Css/Menu.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="nav-bar-container">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <div class="tittle">
+        <h2>Our Menu</h2>
+    </div>
+
+    <section class="categories">
+
+        <nav>
+            <a href="Menu.html">All</a>
+            <a href="Burger.html">Burger</a>
+            <a href="Pizza.html">Pizza</a>
+            <a href="Drinks.html">Drinks</a>
+            <a href="Dessert.html" style="background-color: white;">Desserts</a>
+            <a href="Snacks.html">Snacks</a>
+        </nav>
+
+    </section>
+
+    <section class="cards">
+
+        <!-- Dessert 1 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert1.jpg" alt="dessert1">
+
+            <h2>The Golden Tart</h2>
+
+            <h2>90 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 12 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'201',
+                name:'The Golden Tart',
+                price:90,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 2 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert2.jpg" alt="dessert2">
+
+            <h2>The Velvet Dome</h2>
+
+            <h2>120 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 12 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'202',
+                name:'The Velvet Dome',
+                price:120,
+            time : 12
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 3 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert3.jpg" alt="dessert3">
+
+            <h2>The Baklava Supreme</h2>
+
+            <h2>130 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 15 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'203',
+                name:'The Baklava Supreme',
+                price:130,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 4 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert4.jpg" alt="dessert4">
+
+            <h2>Lava Cake Sublime</h2>
+
+            <h2>180 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 18 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'204',
+                name:'Lava Cake Sublime',
+                price:180,
+            time : 18
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 5 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert5.jpg" alt="dessert5">
+
+            <h2>Truffle Platter</h2>
+
+            <h2>160 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 18 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'205',
+                name:'Truffle Platter',
+                price:160,
+            time : 18
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 6 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert6.jpg" alt="dessert6">
+
+            <h2>Golden Baklava</h2>
+
+            <h2>110 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 15 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'206',
+                name:'Golden Baklava',
+                price:110,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Dessert 7 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/dessert7.jpg" alt="dessert7">
+
+            <h2>Berry Tartlet</h2>
+
+            <h2>140 EGP</h2>
+
+            <h4>
+                <i class="fa fa-clock"></i> 15 min
+            </h4>
+
+            <button onclick="addToCart({
+                id:'207',
+                name:'Berry Tartlet',
+                price:140,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i>
+                Add to Cart
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="Js/cartManagment.js"></script>
+
+</body>
+
+</html>
+

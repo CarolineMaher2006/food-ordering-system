@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC - Home</title>
+
+    <link rel="stylesheet" href="Css/Menu.css">
+    <link rel="stylesheet" href="Css/Game.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="nav-bar-container">
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+    </header>
+    <h2>Your Order is Get Prepared... &nbsp; <i class="fa fa-hourglass-half" style="color:white"></i> </h2>
+    <p>Why Not Play A Quick Game While YOU Wait...&nbsp <i class="fa fa-trophy " style=" color: white;"></i></p>
+    <br>
+    <hr>
+    <center>
+
+        <div class="timer-box">
+            <h3>Your Order Will be Ready In </h3>
+            <h1 id="time">--:--</h1>
+        </div>
+    </center>
+
+    <h1>Tic Tac Toe</h1>
+    <div class="score">
+        player: <span id="Player-Score">0</span>
+        Bot: <span id="Bot-Score">0</span>
+        Draws: <span id="Draws-Score">0</span>
+    </div>
+    
+     <div class="status" >You:<img src="Assets/Images/X.jpg" alt="X" width="80px" height="80px" class="icon"></div>
+     
+     <div class="status" >Bot: <img src="Assets/Images/O.jpg" alt="O" width="80px" height="80px"  class="icon"></div>
+     <div class="status" id="status">
+        Your Turn
+    </div>
+       <button class="newGame" onclick="newGame()">New Game</button>
+    <div class="board" id="board">
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+        <button class="Cell"></button>
+
+    </div>
+   
+  
+    <script src="Js/Game.js"></script>
+</body>
+
+</html>

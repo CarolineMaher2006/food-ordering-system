@@ -1,0 +1,111 @@
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    min-width: 650px; /* Ensure table remains readable on mobile without squishing columns */
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: url("../Assets/Images/background.jpg");
+    border: 2px solid #f5c542;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: rgba(15, 15, 15, 0.95);
+    color: #f5c542;
+    text-shadow:
+        0 0 5px #ffd700,
+        0 0 15px #ffcc00;
+    padding: 15px;
+    text-align: left;
+    font-size: 1.1rem;
+    border-bottom: 2px solid #f5c542;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid rgba(245, 197, 66, 0.3);
+    color: #f5c542;
+    text-shadow:
+        0 0 5px #ffd700,
+        0 0 15px #ffcc00;
+    font-size: 1rem;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+}
+
+.clear-cart-btn {
+    display: inline-block;
+    background: black;
+    color: #f5c542;
+    text-shadow:
+        0 0 5px #ffd700,
+        0 0 15px #ffcc00;
+    border: 2px solid #f5c542;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 15px 10px;
+}
+
+.clear-cart-btn:hover {
+    background: #ff4a4a;
+    color: black;
+    border-color: #ff4a4a;
+    transform: scale(1.05);
+}
+
+.checkout-btn {
+    display: inline-block;
+    background: black;
+    color: #f5c542;
+    text-shadow:
+        0 0 5px #ffd700,
+        0 0 15px #ffcc00;
+    border: 2px solid #f5c542;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 15px 10px;
+}
+
+.checkout-btn:hover {
+    background-color: #2e7d32;
+    color: white;
+    border-color: #2e7d32;
+    transform: scale(1.05);
+}
+
+/* -------- Responsive -------- */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .clear-cart-btn, .checkout-btn {
+        width: calc(100% - 20px);
+        margin: 8px 10px;
+        text-align: center;
+        box-sizing: border-box;
+        display: block;
+    }
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRMC - Pizza Page</title>
+
+    <link rel="stylesheet" href="Css/Menu.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="nav-bar-container">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="Assets/Images/image.png" alt="logo CRMC">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Menu.html">Menu</a>
+            <a href="Cart.html">Cart</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Game.html">Game</a>
+        </nav>
+
+        <div class="cart">
+            <a href="Cart.html">
+                <i class="fa fa-shopping-cart"></i>
+                <span class="count"  style="color:black">0</span>
+            </a>
+        </div>
+
+    </header>
+
+    <div class="tittle">
+        <h2>Our Menu</h2>
+    </div>
+
+    <section class="categories">
+
+        <nav>
+            <a href="Menu.html">All</a>
+            <a href="Burger.html">Burger</a>
+            <a href="Pizza.html" style="background-color: white;">Pizza</a>
+            <a href="Drinks.html">Drinks</a>
+            <a href="Dessert.html">Desserts</a>
+            <a href="Snacks.html">Snacks</a>
+        </nav>
+
+    </section>
+
+    <section class="cards">
+
+        <!-- Pizza 1 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza1.jpg" alt="pizza1">
+
+            <h2>The Diavola</h2>
+            <h2>130 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'401',
+                name:'The Diavola',
+                price:130,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 2 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza2.jpg" alt="pizza2">
+
+            <h2>The Veggie Harvest</h2>
+            <h2>140 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'402',
+                name:'The Veggie Harvest',
+                price:140,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 3 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza3.jpg" alt="pizza3">
+
+            <h2>The Seafood Special</h2>
+            <h2>140 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+            <button onclick="addToCart({
+                id:'403',
+                name:'The Seafood Special',
+                price:140,
+            time : 20
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 4 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza4.jpg" alt="pizza4">
+
+            <h2>The Fungi Feast</h2>
+            <h2>120 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'404',
+                name:'The Fungi Feast',
+                price:120,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 5 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza5.jpg" alt="pizza5">
+
+            <h2>Smoky Salami</h2>
+            <h2>160 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'405',
+                name:'Smoky Salami',
+                price:160,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 6 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza6.jpg" alt="pizza6">
+
+            <h2>Mediterranean</h2>
+            <h2>150 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 20 min</h4>
+
+            <button onclick="addToCart({
+                id:'406',
+                name:'Mediterranean Pizza',
+                price:150,
+            time : 20
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+        <!-- Pizza 7 -->
+        <div class="cards-info">
+
+            <img src="Assets/Images/pizza7.jpg" alt="pizza7">
+
+            <h2>Four Cheese</h2>
+            <h2>130 EGP</h2>
+
+            <h4><i class="fa fa-clock"></i> 15 min</h4>
+
+            <button onclick="addToCart({
+                id:'407',
+                name:'Four Cheese',
+                price:130,
+            time : 15
+            })">
+
+                <i class="fa fa-shopping-cart"></i> Add to Cart
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script src="Js/cartManagment.js"></script>
+
+</body>
+
+</html>

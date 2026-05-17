@@ -1,0 +1,152 @@
+form {
+  display: block;
+  width: 100%;
+}
+
+form legend {
+  color: #f5c542;
+  text-shadow:
+    0 0 5px #ffd700,
+    0 0 15px #ffcc00;
+  padding-bottom: 20px;
+  font-size: 1.75rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+label {
+  color: #f5c542;
+  text-shadow:
+    0 0 5px #ffd700,
+    0 0 15px #ffcc00;
+  font-size: 1.2rem;
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input, textarea {
+  width: 100%;
+  color: white;
+  font-size: 1.1rem;
+  background-image: url(../Assets/Images/background.jpg);
+  background-size: cover;
+  border: 2px solid #f5c542;
+  border-radius: 8px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #ffd700;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+.place-order {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  background: black;
+  color: #f5c542;
+  text-shadow:
+    0 0 5px #ffd700,
+    0 0 15px #ffcc00;
+  border: 2px solid #f5c542;
+  padding: 14px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.place-order:hover {
+  background: white;
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+.place-order:active {
+  transform: translateY(0);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.left {
+  flex: 1.2;
+  width: 100%;
+}
+
+.your-order {
+  flex: 0.8;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  background-image: url(../Assets/Images/background.jpg);
+  background-size: cover;
+  border: 2px solid #f5c542;
+  color: #f5c542;
+  text-shadow:
+    0 0 5px #ffd700,
+    0 0 15px #ffcc00;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.your-order h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(245, 197, 66, 0.3);
+  color: white;
+}
+
+#orderSummary {
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+#orderTotal {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f5c542;
+}
+
+/* -------- Responsive -------- */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 15px;
+  }
+
+  .left, .your-order {
+    width: 100%;
+  }
+
+  .place-order {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  input, textarea {
+    font-size: 1rem;
+  }
+}
