@@ -38,6 +38,9 @@ function getEstimatedTime() {
 
     return Math.max(...UserCart.map(item => item.time || 0));
 }
+function isValidEgyptianPhone(phone) {
+    return /^(010|011|012|015)\d{8}$/.test(phone);
+}
 
 // =========================
 // Place Order
@@ -56,6 +59,11 @@ function placeOrder() {
 
     if (!fullName || !phone || !tableNumber) {
         alert("Please fill all required fields!");
+        return;
+    }
+    if(!isValidEgyptianPhone(phone))
+    {
+        alert("Please Enter Valid Phone Number!");
         return;
     }
 
